@@ -1,0 +1,1 @@
+This is a public collection of concepts we've learned over the years - feel free to [create a new issue](https://github.com/Manchester-Central/.github/issues/new) if you have improvements or questions!
